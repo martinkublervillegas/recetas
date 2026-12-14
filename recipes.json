@@ -2136,6 +2136,1373 @@
           "unit": null
         }
       ]
+    },
+    {
+      "slug": "anchovy-crema-chicken-courgettes-panzanella",
+      "title": "Anchovy Crema with Grilled Chicken, Courgettes and Panzanella",
+      "image": "https://substackcdn.com/image/fetch/$s_!7xEt!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4be8931a-7666-495a-ae58-a00b9f58ecef_2448x1598.png",
+      "time": {
+        "label": "~1 h 15 min + 4 h marinating",
+        "minutes": 315
+      },
+      "servings": "~4",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/anchovy-crema-with-grilled-chicken",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "pollo"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-14",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "anchovies",
+          "qty": 1,
+          "unit": "can"
+        },
+        {
+          "item": "sourdough bread",
+          "qty": 75,
+          "unit": "g"
+        },
+        {
+          "item": "eggs",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "item": "egg",
+          "qty": 1,
+          "unit": null,
+          "optional": true
+        },
+        {
+          "item": "garlic",
+          "qty": 1,
+          "unit": "clove"
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "Dijon mustard",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "neutral oil",
+          "qty": 150,
+          "unit": "ml"
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "whole chicken",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "lemons",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "item": "Dijon mustard",
+          "qty": 4,
+          "unit": "tbsp"
+        },
+        {
+          "item": "olive oil",
+          "qty": 4,
+          "unit": "tbsp"
+        },
+        {
+          "item": "garlic",
+          "qty": 6,
+          "unit": "clove"
+        },
+        {
+          "item": "ginger",
+          "qty": null,
+          "unit": null,
+          "optional": true
+        },
+        {
+          "item": "chives",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "olive oil",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "courgettes",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "cannellini or butter beans",
+          "qty": 1,
+          "unit": "can"
+        },
+        {
+          "item": "parsley",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "chives",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "olive oil",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "sourdough bread",
+          "qty": 200,
+          "unit": "g"
+        },
+        {
+          "item": "tomatoes",
+          "qty": 300,
+          "unit": "g"
+        },
+        {
+          "item": "basil",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "olive oil",
+          "qty": 6,
+          "unit": "tbsp"
+        },
+        {
+          "item": "sherry vinegar",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "anchovy fillets",
+          "qty": 4,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "arroz-con-pollo-secret-sauce",
+      "title": "Arroz con Pollo with Secret Sauce",
+      "image": "https://substackcdn.com/image/fetch/$s_!msuv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F58fab2bd-06ad-4767-acd4-aebacbb2bfad_4032x3024.jpeg",
+      "time": {
+        "label": "~45 min + 1 h salting",
+        "minutes": 105
+      },
+      "servings": "3–4",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/arroz-con-pollo",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "pollo"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-14",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "bone-in chicken thighs",
+          "qty": 4,
+          "unit": null
+        },
+        {
+          "item": "short grain rice",
+          "qty": 300,
+          "unit": "g"
+        },
+        {
+          "item": "plum tomatoes",
+          "qty": 6,
+          "unit": null
+        },
+        {
+          "item": "chicken stock cube",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "chipotles in adobo",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "tinned chickpeas",
+          "qty": 150,
+          "unit": "g"
+        },
+        {
+          "item": "onions",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "item": "garlic",
+          "qty": 6,
+          "unit": "clove"
+        },
+        {
+          "item": "jalapeño",
+          "qty": 1,
+          "unit": null,
+          "optional": true
+        },
+        {
+          "item": "oil",
+          "qty": 3,
+          "unit": "tbsp"
+        },
+        {
+          "item": "smoked paprika",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "chilli powder",
+          "qty": 2,
+          "unit": "tsp"
+        },
+        {
+          "item": "sazonador",
+          "qty": 0.5,
+          "unit": "tbsp"
+        },
+        {
+          "item": "water",
+          "qty": 240,
+          "unit": "ml"
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "radishes",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "coriander",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "jalapeño",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "green onions",
+          "qty": 4,
+          "unit": null
+        },
+        {
+          "item": "avocado",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "neutral oil",
+          "qty": 100,
+          "unit": "ml"
+        },
+        {
+          "item": "apple cider vinegar",
+          "qty": 25,
+          "unit": "ml"
+        },
+        {
+          "item": "pickled ginger",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "lime",
+          "qty": 0.5,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "beef-stew-crispy-sage-capers",
+      "title": "Beef Stew with Crispy Sage, Garlic and Capers",
+      "image": "https://substackcdn.com/image/fetch/$s_!BN3R!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0b8efbc4-5ba7-4455-b203-56b5528e8612_3024x4032.jpeg",
+      "time": {
+        "label": "~3 h 15 min",
+        "minutes": 195
+      },
+      "servings": "~4–6",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/adip-beef-stew",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "guiso",
+        "vacuno"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-14",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "stewing beef",
+          "qty": 1000,
+          "unit": "g"
+        },
+        {
+          "item": "olive oil",
+          "qty": 3,
+          "unit": "tbsp"
+        },
+        {
+          "item": "celery",
+          "qty": 3,
+          "unit": "stalk"
+        },
+        {
+          "item": "carrots",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "item": "silverskin onions in vinegar",
+          "qty": 440,
+          "unit": "g"
+        },
+        {
+          "item": "Charlotte potatoes",
+          "qty": 350,
+          "unit": "g"
+        },
+        {
+          "item": "swede",
+          "qty": 400,
+          "unit": "g"
+        },
+        {
+          "item": "thyme",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "parsley",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "bay leaves",
+          "qty": 3,
+          "unit": "leaf"
+        },
+        {
+          "item": "Guinness",
+          "qty": 440,
+          "unit": "ml"
+        },
+        {
+          "item": "beef stock",
+          "qty": 600,
+          "unit": "ml"
+        },
+        {
+          "item": "Dijon mustard",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "Worcestershire sauce",
+          "qty": null,
+          "unit": null,
+          "optional": true
+        },
+        {
+          "item": "plain flour",
+          "qty": 50,
+          "unit": "g"
+        },
+        {
+          "item": "unsalted butter",
+          "qty": 50,
+          "unit": "g"
+        },
+        {
+          "item": "sea salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "sage",
+          "qty": 40,
+          "unit": "g"
+        },
+        {
+          "item": "garlic",
+          "qty": 4,
+          "unit": "clove"
+        },
+        {
+          "item": "capers",
+          "qty": 4,
+          "unit": "tbsp"
+        },
+        {
+          "item": "chives",
+          "qty": 15,
+          "unit": "g"
+        },
+        {
+          "item": "anchovy fillets",
+          "qty": 4,
+          "unit": null
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "olive oil",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "chicken-and-lentils",
+      "title": "Chicken and Lentils",
+      "image": "https://substackcdn.com/image/fetch/$s_!6jpW!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3430e665-844e-4b8d-a00f-e3800fe11c2c_1456x1822.png",
+      "time": {
+        "label": "~1 h 15 min",
+        "minutes": 75
+      },
+      "servings": "4",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/chicken-and-lentils",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "guiso",
+        "pollo",
+        "legumbres"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-14",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "bone-in chicken legs",
+          "qty": 3,
+          "unit": null
+        },
+        {
+          "item": "carrots",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "item": "fennel",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "shallot",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "leek",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "garlic",
+          "qty": 4,
+          "unit": "clove"
+        },
+        {
+          "item": "lentils",
+          "qty": 200,
+          "unit": "g"
+        },
+        {
+          "item": "chicken stock",
+          "qty": 600,
+          "unit": "ml"
+        },
+        {
+          "item": "thyme",
+          "qty": 4,
+          "unit": "sprig"
+        },
+        {
+          "item": "parsley",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "chives",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "dijon mustard",
+          "qty": 2,
+          "unit": "tsp"
+        },
+        {
+          "item": "sherry vinegar",
+          "qty": 2,
+          "unit": "tsp"
+        },
+        {
+          "item": "butter",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "olive oil",
+          "qty": 2,
+          "unit": "tsp"
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "chicken-braised-cabbage-salsa-verde",
+      "title": "Chicken, Braised Cabbage and Salsa Verde",
+      "image": "https://substackcdn.com/image/fetch/$s_!yT67!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b1eced3-7882-48fb-824f-ac57cb7776d0_1998x2998.jpeg",
+      "time": {
+        "label": "~55 min",
+        "minutes": 55
+      },
+      "servings": "2–3",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/chicken-braised-cabbage-and-salsa",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "horno",
+        "pollo"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-14",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "chicken",
+          "qty": 0.5,
+          "unit": null
+        },
+        {
+          "item": "rosemary",
+          "qty": 3,
+          "unit": "sprig"
+        },
+        {
+          "item": "thyme",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "garlic",
+          "qty": 8,
+          "unit": "clove"
+        },
+        {
+          "item": "extra virgin olive oil",
+          "qty": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "savoy cabbage",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "butter",
+          "qty": 3,
+          "unit": "tbsp"
+        },
+        {
+          "item": "extra virgin olive oil",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "white wine",
+          "qty": 100,
+          "unit": "ml"
+        },
+        {
+          "item": "chicken stock",
+          "qty": 100,
+          "unit": "ml"
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "extra virgin olive oil",
+          "qty": 4,
+          "unit": "tbsp"
+        },
+        {
+          "item": "anchovy fillets",
+          "qty": 6,
+          "unit": null
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "garlic",
+          "qty": 1,
+          "unit": "clove"
+        },
+        {
+          "item": "jalapeño",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "basil",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "chives",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "white wine",
+          "qty": 3,
+          "unit": "tbsp"
+        }
+      ]
+    },
+    {
+      "slug": "chicken-chorizo-potato-tray-bake",
+      "title": "Chicken and Chorizo Tray Bake with Potatoes, Shallots and Tomatoes",
+      "image": "https://substackcdn.com/image/fetch/$s_!QP5d!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3519a2f1-43b3-45cb-b491-57b7fa0b63ab_4032x3024.jpeg",
+      "time": {
+        "label": "~1 h 30 min",
+        "minutes": 90
+      },
+      "servings": "~4",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/the-only-tray-bake-i-make",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "horno",
+        "pollo"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-14",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "bone-in skin-on chicken thighs",
+          "qty": 8,
+          "unit": null
+        },
+        {
+          "item": "potatoes",
+          "qty": 1500,
+          "unit": "g"
+        },
+        {
+          "item": "medium tomatoes",
+          "qty": 500,
+          "unit": "g"
+        },
+        {
+          "item": "shallots",
+          "qty": 5,
+          "unit": null
+        },
+        {
+          "item": "garlic",
+          "qty": 6,
+          "unit": "clove"
+        },
+        {
+          "item": "chorizo",
+          "qty": 75,
+          "unit": "g"
+        },
+        {
+          "item": "stock",
+          "qty": 200,
+          "unit": "ml"
+        },
+        {
+          "item": "white wine",
+          "qty": 200,
+          "unit": "ml"
+        },
+        {
+          "item": "olive oil",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "smoked paprika",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "dried onion",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "dried garlic",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "dried thyme and oregano mix",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "mushroom seasoning",
+          "qty": null,
+          "unit": null,
+          "optional": true
+        },
+        {
+          "item": "lemons",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "parsley",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "chives",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "crusty bread",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "lamb's lettuce",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "spring onions",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "olive oil",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "white wine vinegar",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "Dijon mustard",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "shallots",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "chicken-creamy-orzo-spring-vegetables",
+      "title": "Chicken and Creamy Orzo with Spring Vegetables",
+      "image": "https://substackcdn.com/image/fetch/$s_!as8g!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc373447d-6745-496e-bd05-4ffda25680d6_3024x4032.jpeg",
+      "time": {
+        "label": "~45 min",
+        "minutes": 45
+      },
+      "servings": "2–3",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/chicken-and-creamy-orzo",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "pasta",
+        "pollo"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-14",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "skin-on chicken breasts",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "item": "orzo",
+          "qty": 200,
+          "unit": "g"
+        },
+        {
+          "item": "asparagus",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "spring greens",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "peas",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "item": "cherry tomatoes",
+          "qty": 8,
+          "unit": null
+        },
+        {
+          "item": "leek",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "garlic",
+          "qty": 2,
+          "unit": "clove"
+        },
+        {
+          "item": "shallot",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "white wine",
+          "qty": 100,
+          "unit": "ml"
+        },
+        {
+          "item": "chicken stock",
+          "qty": 100,
+          "unit": "ml"
+        },
+        {
+          "item": "butter",
+          "qty": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "dried chilli flakes",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "Dijon mustard",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "Parmesan",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "parsley",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "heavy cream",
+          "qty": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "easy-chicken-noodle-soup",
+      "title": "Easy Chicken Noodle Soup",
+      "image": "https://substackcdn.com/image/fetch/$s_!Hl89!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f5b7961-b855-4b62-b7f4-b04a33b354e3_2518x2010.png",
+      "time": {
+        "label": "~2 h",
+        "minutes": 120
+      },
+      "servings": "Not stated",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/easy-chicken-noodle-soup",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "sopa",
+        "pollo"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-14",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "whole chicken",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "carrots",
+          "qty": 4,
+          "unit": null
+        },
+        {
+          "item": "celery",
+          "qty": 6,
+          "unit": "stalk"
+        },
+        {
+          "item": "white onions",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "item": "radishes",
+          "qty": 12,
+          "unit": null,
+          "optional": true
+        },
+        {
+          "item": "olive oil",
+          "qty": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "white wine",
+          "qty": null,
+          "unit": null,
+          "optional": true
+        },
+        {
+          "item": "noodles",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "spicy-carottes-rapees-chicken-pan-sauce",
+      "title": "Spicy Carottes Râpées and Chicken with Pan Sauce",
+      "image": "https://substackcdn.com/image/fetch/$s_!bbZA!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcddc5905-364c-4a58-9aeb-3b678d280825_5824x3882.jpeg",
+      "time": {
+        "label": "~45 min",
+        "minutes": 45
+      },
+      "servings": "2–3",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/spicy-carottes-rapees-and-chicken",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "ensalada",
+        "pollo"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-14",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "carrots",
+          "qty": 4,
+          "unit": null
+        },
+        {
+          "item": "almonds",
+          "qty": 20,
+          "unit": "g"
+        },
+        {
+          "item": "sesame seeds",
+          "qty": 10,
+          "unit": "g"
+        },
+        {
+          "item": "parsley",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "gochujang",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "maple syrup",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "white wine vinegar",
+          "qty": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "extra virgin olive oil",
+          "qty": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "bone-in chicken thighs",
+          "qty": 4,
+          "unit": null
+        },
+        {
+          "item": "olive oil",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "white wine",
+          "qty": 150,
+          "unit": "ml"
+        },
+        {
+          "item": "white miso",
+          "qty": 0.5,
+          "unit": "tbsp"
+        },
+        {
+          "item": "dijon mustard",
+          "qty": 0.5,
+          "unit": "tbsp"
+        },
+        {
+          "item": "cream",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "spring-green-chicken-chilli",
+      "title": "Spring Green Chilli",
+      "image": "https://substackcdn.com/image/fetch/$s_!I8NP!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d391f65-b632-4d73-bc1b-e10fbb711180_5000x3333.jpeg",
+      "time": {
+        "label": "~40 min",
+        "minutes": 40
+      },
+      "servings": "4–6",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/spring-green-chilli",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "guiso",
+        "pollo",
+        "legumbres"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-14",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "minced chicken",
+          "qty": 500,
+          "unit": "g"
+        },
+        {
+          "item": "white beans",
+          "qty": 1,
+          "unit": "can"
+        },
+        {
+          "item": "shallot",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "celery",
+          "qty": 3,
+          "unit": "stalk"
+        },
+        {
+          "item": "fennel",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "leeks",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "item": "garlic",
+          "qty": 2,
+          "unit": "clove"
+        },
+        {
+          "item": "white wine",
+          "qty": 200,
+          "unit": "ml"
+        },
+        {
+          "item": "chicken stock",
+          "qty": 300,
+          "unit": "ml"
+        },
+        {
+          "item": "green bell peppers",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "item": "jalapeños",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "item": "parsley",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "coriander",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "dill",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "limes",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "item": "avocado",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "sour cream or crème fraîche",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "sazonador seasoning",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "olive oil",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        }
+      ]
     }
   ]
 }
