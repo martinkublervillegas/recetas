@@ -8,7 +8,8 @@
       "ensalada",
       "horno",
       "dip",
-      "hamburguesa"
+      "hamburguesa",
+      "tacos"
     ],
     "base": [
       "vegetariano",
@@ -20,8 +21,12 @@
     ],
     "ingrediente": [
       "aji-amarillo",
+      "atun",
+      "berenjena",
       "betarraga",
       "burrata",
+      "caballa",
+      "camarones",
       "camote",
       "carne-molida",
       "cebollin",
@@ -37,15 +42,21 @@
       "lentejas-negras",
       "lentejas-puy",
       "papa",
+      "papel-de-arroz",
+      "pescado-blanco",
       "pimenton-rojo",
       "platano-macho",
+      "polenta",
       "pollo",
       "porotos-blancos",
       "porotos-canarios",
       "porotos-negros",
       "porotos-rojos",
       "puerro",
+      "rabanos",
       "ricotta",
+      "salame",
+      "tocino",
       "tomate",
       "zanahoria",
       "zapallo",
@@ -3499,6 +3510,2211 @@
         },
         {
           "item": "black pepper",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "family-favourite-bolognese",
+      "title": "My Family's Favourite Bolognese",
+      "image": "https://substackcdn.com/image/fetch/$s_!EP9F!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb63e80cf-61f5-48ae-96e3-06cbff18cf7d_1060x1325.png",
+      "time": {
+        "label": "~2 h 15 min",
+        "minutes": 135
+      },
+      "servings": "6",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/my-familys-favourite-bolognese",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "pasta",
+        "vacuno",
+        "carne-molida"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-17",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "ground beef",
+          "qty": 200,
+          "unit": "g"
+        },
+        {
+          "item": "ground lamb",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "item": "Italian fennel pork sausage",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "item": "carrots",
+          "qty": 4,
+          "unit": null
+        },
+        {
+          "item": "celery",
+          "qty": 3,
+          "unit": "stalk"
+        },
+        {
+          "item": "onion",
+          "qty": 80,
+          "unit": "g"
+        },
+        {
+          "item": "olive oil",
+          "qty": 3,
+          "unit": "tbsp"
+        },
+        {
+          "item": "tomato paste",
+          "qty": 3,
+          "unit": "tbsp"
+        },
+        {
+          "item": "white wine",
+          "qty": 250,
+          "unit": "ml"
+        },
+        {
+          "item": "whole milk",
+          "qty": 250,
+          "unit": "ml"
+        },
+        {
+          "item": "chicken stock",
+          "qty": 250,
+          "unit": "ml"
+        },
+        {
+          "item": "parmesan",
+          "qty": 1,
+          "unit": "rind"
+        },
+        {
+          "item": "nutmeg",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "heavy cream",
+          "qty": 1,
+          "unit": "tbsp",
+          "optional": true
+        },
+        {
+          "item": "parmesan",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "pasta",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "cod-boiled-lemon-caper-sauce",
+      "title": "Cod with Boiled Lemon and Caper Sauce",
+      "image": "https://substackcdn.com/image/fetch/$s_!ygIO!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F989b9db9-1bc9-4547-a888-a5b67cfd2d37_3024x4032.jpeg",
+      "time": {
+        "label": "~3 h 30 min + cooling",
+        "minutes": 210
+      },
+      "servings": "2",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/cod-with-boiled-lemon-and-caper-sauce",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "pescado",
+        "pescado-blanco",
+        "espinaca"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-17",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "unwaxed organic lemons",
+          "qty": 4,
+          "unit": null
+        },
+        {
+          "item": "capers",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "head of garlic",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "bay leaves",
+          "qty": 2,
+          "unit": "leaf"
+        },
+        {
+          "item": "olive oil",
+          "qty": 6,
+          "unit": "tbsp"
+        },
+        {
+          "item": "fennel seeds",
+          "qty": 1,
+          "unit": "pinch"
+        },
+        {
+          "item": "chilli flakes",
+          "qty": 1,
+          "unit": "pinch"
+        },
+        {
+          "item": "parsley",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "skin-on cod fillets",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "item": "baby spinach",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "item": "baby potatoes",
+          "qty": 300,
+          "unit": "g"
+        },
+        {
+          "item": "young garlic",
+          "qty": 4,
+          "unit": "clove"
+        },
+        {
+          "item": "olive oil",
+          "qty": 4,
+          "unit": "tbsp"
+        },
+        {
+          "item": "single cream",
+          "qty": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "lemon",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "dukkah-crusted-tuna-pepper-potato-salad",
+      "title": "Dukkah Crusted Tuna with Roasted Pepper Potato Salad",
+      "image": "https://substackcdn.com/image/fetch/$s_!Iapu!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9ca7fdb2-cbb4-48bd-9e6c-7fd1d5196471_1778x2220.png",
+      "time": {
+        "label": "~45 min",
+        "minutes": 45
+      },
+      "servings": "2–3",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/dukkah-crusted-tuna-with-roasted",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "pescado",
+        "atun",
+        "papa"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-17",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "fresh tuna",
+          "qty": 400,
+          "unit": "g"
+        },
+        {
+          "item": "dukkah",
+          "qty": 4,
+          "unit": "tbsp"
+        },
+        {
+          "item": "coriander seeds",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "fennel seeds",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "cumin seeds",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "sesame seeds",
+          "qty": null,
+          "unit": null,
+          "optional": true
+        },
+        {
+          "item": "jarred grilled red peppers",
+          "qty": 125,
+          "unit": "g"
+        },
+        {
+          "item": "capers",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "English cucumber",
+          "qty": 0.5,
+          "unit": null
+        },
+        {
+          "item": "punnet of cherry tomatoes",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "avocado",
+          "qty": 0.5,
+          "unit": null
+        },
+        {
+          "item": "new potatoes",
+          "qty": 8,
+          "unit": null
+        },
+        {
+          "item": "parsley",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "basil",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "extra virgin olive oil",
+          "qty": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "sherry vinegar",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "flaky salt",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "fish-tacos",
+      "title": "Fish Tacos",
+      "image": "https://substackcdn.com/image/fetch/$s_!OylE!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F208fb041-745d-49e6-b7e9-41fc5c2821a8_3024x4032.jpeg",
+      "time": {
+        "label": "~1 h",
+        "minutes": 60
+      },
+      "servings": "About 6 tacos",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/fish-tacos",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "tacos",
+        "pescado",
+        "pescado-blanco"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-17",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "corn tortillas",
+          "qty": 6,
+          "unit": null
+        },
+        {
+          "item": "white cabbage",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "flaky white fish",
+          "qty": 350,
+          "unit": "g"
+        },
+        {
+          "item": "frying oil",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "sugar",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "beer",
+          "qty": 300,
+          "unit": "ml"
+        },
+        {
+          "item": "cake flour",
+          "qty": 200,
+          "unit": "g"
+        },
+        {
+          "item": "cornstarch",
+          "qty": 40,
+          "unit": "g"
+        },
+        {
+          "item": "salt",
+          "qty": 1,
+          "unit": "pinch"
+        },
+        {
+          "item": "American mustard",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "ice cubes",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "mayonnaise",
+          "qty": 3,
+          "unit": "tbsp"
+        },
+        {
+          "item": "crème fraîche",
+          "qty": 3,
+          "unit": "tbsp"
+        },
+        {
+          "item": "large shallot",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "capers",
+          "qty": 3,
+          "unit": "tbsp"
+        },
+        {
+          "item": "cornichons",
+          "qty": 3,
+          "unit": "tbsp"
+        },
+        {
+          "item": "bunch of chives",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "bunch of coriander",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "limes",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "item": "chipotles in adobo",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "garlic",
+          "qty": 1,
+          "unit": "clove",
+          "optional": true
+        },
+        {
+          "item": "salt",
+          "qty": 1,
+          "unit": "pinch"
+        },
+        {
+          "item": "sugar",
+          "qty": 1,
+          "unit": "pinch"
+        },
+        {
+          "item": "MSG",
+          "qty": 1,
+          "unit": "pinch"
+        }
+      ]
+    },
+    {
+      "slug": "seared-radish-salad-whipped-feta",
+      "title": "Seared Radish Salad with Whipped Feta",
+      "image": "assets/heroes/seared-radish-salad-whipped-feta.jpg",
+      "time": {
+        "label": "~30 min + 1 h chilling",
+        "minutes": 90
+      },
+      "servings": "4",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/mackerel-and-radishes-are-in-season",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "ensalada",
+        "vegetariano",
+        "rabanos",
+        "feta"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-17",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "khobez flatbreads",
+          "qty": 6,
+          "unit": null
+        },
+        {
+          "item": "feta",
+          "qty": 200,
+          "unit": "g"
+        },
+        {
+          "item": "Greek yogurt",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "item": "breakfast radishes",
+          "qty": 12,
+          "unit": null
+        },
+        {
+          "item": "garlic",
+          "qty": 2,
+          "unit": "clove"
+        },
+        {
+          "item": "red chilli",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "chilli flakes",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "green bell pepper",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "celery",
+          "qty": 2,
+          "unit": "stalk"
+        },
+        {
+          "item": "parsley",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "coriander",
+          "qty": 1,
+          "unit": "handful",
+          "optional": true
+        },
+        {
+          "item": "bunch of spring onions",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "pomegranate seeds",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "item": "ground cumin",
+          "qty": 2,
+          "unit": "tsp"
+        },
+        {
+          "item": "pomegranate molasses",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "lemon",
+          "qty": 0.5,
+          "unit": null
+        },
+        {
+          "item": "sugar",
+          "qty": 1,
+          "unit": "pinch",
+          "optional": true
+        },
+        {
+          "item": "olive oil",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "grilled-mackerel-burgers",
+      "title": "Grilled Mackerel Burgers",
+      "image": "assets/heroes/grilled-mackerel-burgers.jpg",
+      "time": {
+        "label": "~40 min",
+        "minutes": 40
+      },
+      "servings": "4",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/mackerel-and-radishes-are-in-season",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "hamburguesa",
+        "pescado",
+        "caballa",
+        "rabanos"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-17",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "sugar",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "mackerel fillets",
+          "qty": 4,
+          "unit": null
+        },
+        {
+          "item": "large heirloom tomato",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "garlic",
+          "qty": 1,
+          "unit": "clove"
+        },
+        {
+          "item": "ginger",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "chilli flakes",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "sugar",
+          "qty": 1,
+          "unit": "tsp",
+          "optional": true
+        },
+        {
+          "item": "red onion",
+          "qty": 0.5,
+          "unit": null
+        },
+        {
+          "item": "finger radishes",
+          "qty": 6,
+          "unit": null
+        },
+        {
+          "item": "jalapeño",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "dill",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "mint",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "extra virgin olive oil",
+          "qty": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "rice vinegar",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "burger buns",
+          "qty": 4,
+          "unit": null
+        },
+        {
+          "item": "mayonnaise",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "flaky salt",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "carrot-ginger-soup-spiced-chickpeas",
+      "title": "Carrot and Ginger Soup with Spiced Chickpeas",
+      "image": "https://substackcdn.com/image/fetch/$s_!OGwZ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21ed2de9-c7a0-4cc0-9986-6ea8c15b7081_6240x4160.jpeg",
+      "time": {
+        "label": "~45 min",
+        "minutes": 45
+      },
+      "servings": "Not stated",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/carrot-and-ginger-soup-with-spiced",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "sopa",
+        "vegetariano",
+        "legumbres",
+        "zanahoria",
+        "garbanzos"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-17",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "carrots",
+          "qty": 350,
+          "unit": "g"
+        },
+        {
+          "item": "potatoes",
+          "qty": 200,
+          "unit": "g"
+        },
+        {
+          "item": "onion",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "item": "thumb of ginger",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "garlic",
+          "qty": 3,
+          "unit": "clove"
+        },
+        {
+          "item": "fennel seeds",
+          "qty": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "coriander seeds",
+          "qty": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "cumin seeds",
+          "qty": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "sesame seeds",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "turmeric",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "unsalted butter",
+          "qty": 4,
+          "unit": "tbsp"
+        },
+        {
+          "item": "stock",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "chickpeas",
+          "qty": 1,
+          "unit": "can"
+        },
+        {
+          "item": "parsley",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "green chilli",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "extra virgin olive oil",
+          "qty": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "togarashi",
+          "qty": 2,
+          "unit": "tsp"
+        },
+        {
+          "item": "lemon",
+          "qty": 0.5,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "grannys-handkerchiefs",
+      "title": "Granny's Handkerchiefs (Spinach and Ricotta Pancakes)",
+      "image": "https://substackcdn.com/image/fetch/$s_!1Sgt!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd8bd5d89-ade2-47b7-9dc9-d0cdfa809b90_2874x3593.jpeg",
+      "time": {
+        "label": "~1 h 15 min",
+        "minutes": 75
+      },
+      "servings": "6–8 small pancakes",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/grannys-handkerchiefs",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "horno",
+        "vegetariano",
+        "espinaca",
+        "ricotta"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-17",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "spinach",
+          "qty": 500,
+          "unit": "g"
+        },
+        {
+          "item": "ricotta",
+          "qty": 250,
+          "unit": "g"
+        },
+        {
+          "item": "eggs",
+          "qty": 3,
+          "unit": null
+        },
+        {
+          "item": "parmesan",
+          "qty": 50,
+          "unit": "g"
+        },
+        {
+          "item": "garlic",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "nutmeg",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "plain flour",
+          "qty": 150,
+          "unit": "g"
+        },
+        {
+          "item": "whole milk",
+          "qty": 500,
+          "unit": "ml"
+        },
+        {
+          "item": "butter",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "item": "passata",
+          "qty": 100,
+          "unit": "ml"
+        },
+        {
+          "item": "olive oil",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "shredded mozzarella",
+          "qty": null,
+          "unit": null,
+          "optional": true
+        }
+      ]
+    },
+    {
+      "slug": "charred-chickpea-chop-salad",
+      "title": "Charred Chickpea Chop Salad",
+      "image": "https://substackcdn.com/image/fetch/$s_!rNXa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe8da7423-14f6-471c-8c80-29b59e96d340_4792x3833.jpeg",
+      "time": {
+        "label": "~25 min + 30 min resting",
+        "minutes": 55
+      },
+      "servings": "2–3",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/when-its-too-hot-to-cook-i-make-this",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "ensalada",
+        "legumbres",
+        "garbanzos",
+        "salame"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-17",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "cherry tomatoes",
+          "qty": 300,
+          "unit": "g"
+        },
+        {
+          "item": "Persian cucumbers",
+          "qty": 3,
+          "unit": null
+        },
+        {
+          "item": "radicchio",
+          "qty": 0.5,
+          "unit": null
+        },
+        {
+          "item": "chickpeas",
+          "qty": 1,
+          "unit": "can"
+        },
+        {
+          "item": "pickled guindilla chillies",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "iceberg lettuce",
+          "qty": 0.5,
+          "unit": null
+        },
+        {
+          "item": "red onion",
+          "qty": 0.5,
+          "unit": null
+        },
+        {
+          "item": "salami",
+          "qty": 40,
+          "unit": "g"
+        },
+        {
+          "item": "Emmental or Gruyère",
+          "qty": 40,
+          "unit": "g"
+        },
+        {
+          "item": "garlic",
+          "qty": 0.5,
+          "unit": "clove"
+        },
+        {
+          "item": "extra virgin olive oil",
+          "qty": 4,
+          "unit": "tbsp"
+        },
+        {
+          "item": "red wine vinegar",
+          "qty": 3,
+          "unit": "tbsp"
+        },
+        {
+          "item": "wholegrain Dijon mustard",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "dried oregano",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "smoked paprika",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "roast-pumpkin-polenta-bacon-parsley-salad",
+      "title": "Roast Pumpkin and Polenta with a Bacon Parsley Salad",
+      "image": "https://substackcdn.com/image/fetch/$s_!8U8m!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc15aea7b-c40a-4302-a259-5a9e4dd44699_2882x3843.jpeg",
+      "time": {
+        "label": "~1 h 10 min",
+        "minutes": 70
+      },
+      "servings": "4",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/roast-pumpkin-and-polenta",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "horno",
+        "zapallo",
+        "polenta",
+        "tocino"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-17",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "Delica pumpkin",
+          "qty": 1500,
+          "unit": "g"
+        },
+        {
+          "item": "olive oil",
+          "qty": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "lemon",
+          "qty": 0.5,
+          "unit": null
+        },
+        {
+          "item": "traditional polenta",
+          "qty": 200,
+          "unit": "g"
+        },
+        {
+          "item": "chicken stock",
+          "qty": 1000,
+          "unit": "ml"
+        },
+        {
+          "item": "fresh thyme",
+          "qty": 6,
+          "unit": "sprig"
+        },
+        {
+          "item": "parmesan",
+          "qty": 40,
+          "unit": "g"
+        },
+        {
+          "item": "salted butter",
+          "qty": 40,
+          "unit": "g"
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "smoked bacon lardons",
+          "qty": 150,
+          "unit": "g"
+        },
+        {
+          "item": "shallots",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "item": "red onion",
+          "qty": 0.5,
+          "unit": null
+        },
+        {
+          "item": "flat-leaf parsley",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "item": "bunch of chives",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "sherry vinegar",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "extra virgin olive oil",
+          "qty": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "charred-aubergine-lasagna",
+      "title": "Charred Aubergine Lasagna with a Winter Salad",
+      "image": "https://substackcdn.com/image/fetch/$s_!Vsjq!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdb5e1b4c-50e4-4f0b-ab94-14579a51037e_1460x1822.png",
+      "time": {
+        "label": "~2 h 30 min",
+        "minutes": 150
+      },
+      "servings": "4",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/charred-aubergine-lasagna",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "pasta",
+        "horno",
+        "berenjena"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-17",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "large aubergines",
+          "qty": 3,
+          "unit": null
+        },
+        {
+          "item": "garlic",
+          "qty": 4,
+          "unit": "clove"
+        },
+        {
+          "item": "anchovy fillets",
+          "qty": 4,
+          "unit": null
+        },
+        {
+          "item": "olive oil",
+          "qty": 4,
+          "unit": "tbsp"
+        },
+        {
+          "item": "cherry tomatoes",
+          "qty": 400,
+          "unit": "g"
+        },
+        {
+          "item": "red chilli",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "chopped tomatoes",
+          "qty": 2,
+          "unit": "can"
+        },
+        {
+          "item": "small bunch of basil",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "red wine vinegar",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "sugar",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "lasagne sheets",
+          "qty": 12,
+          "unit": null
+        },
+        {
+          "item": "parmesan",
+          "qty": 75,
+          "unit": "g"
+        },
+        {
+          "item": "low-moisture mozzarella",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "item": "unsalted butter",
+          "qty": 50,
+          "unit": "g"
+        },
+        {
+          "item": "plain flour",
+          "qty": 50,
+          "unit": "g"
+        },
+        {
+          "item": "whole milk",
+          "qty": 500,
+          "unit": "ml"
+        },
+        {
+          "item": "nutmeg",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "fennel bulb",
+          "qty": 0.5,
+          "unit": null
+        },
+        {
+          "item": "small radicchio",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "orange",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "Dijon mustard",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "extra virgin olive oil",
+          "qty": 3,
+          "unit": "tbsp"
+        },
+        {
+          "item": "red wine vinegar",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "honey",
+          "qty": null,
+          "unit": null,
+          "optional": true
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "cheesy-leeks",
+      "title": "Cheesy Leeks",
+      "image": "https://substackcdn.com/image/fetch/$s_!Eoqr!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F70ec9e9e-ff89-4c96-8fde-50605d73d281_3024x4032.jpeg",
+      "time": {
+        "label": "~1 h 10 min",
+        "minutes": 70
+      },
+      "servings": "Not stated",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/cheesy-leeks",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "horno",
+        "vegetariano",
+        "puerro"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-17",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "medium leeks",
+          "qty": 8,
+          "unit": null
+        },
+        {
+          "item": "white wine",
+          "qty": 150,
+          "unit": "ml"
+        },
+        {
+          "item": "thyme",
+          "qty": 4,
+          "unit": "sprig"
+        },
+        {
+          "item": "parsley",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "chives",
+          "qty": 1,
+          "unit": "handful"
+        },
+        {
+          "item": "olive oil",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "unsalted butter",
+          "qty": 50,
+          "unit": "g"
+        },
+        {
+          "item": "plain flour",
+          "qty": 50,
+          "unit": "g"
+        },
+        {
+          "item": "whole milk",
+          "qty": 500,
+          "unit": "ml"
+        },
+        {
+          "item": "cheddar",
+          "qty": 150,
+          "unit": "g"
+        },
+        {
+          "item": "creamy blue cheese",
+          "qty": 75,
+          "unit": "g"
+        },
+        {
+          "item": "Dijon mustard",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "nutmeg",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "breadcrumbs",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "parmesan",
+          "qty": 50,
+          "unit": "g"
+        },
+        {
+          "item": "thyme",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "olive oil",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "beef-pie-bakers-potatoes",
+      "title": "Beef Pie with Baker's Potatoes",
+      "image": "https://substackcdn.com/image/fetch/$s_!RPdb!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F08681534-e93b-43c2-b4d3-ddb1b49c34f5_1496x1994.png",
+      "time": {
+        "label": "~2 h 30 min",
+        "minutes": 150
+      },
+      "servings": "5–6",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/bakers-potatoes-make-the-perfect",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "horno",
+        "vacuno",
+        "carne-molida",
+        "papa"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-17",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "steak mince",
+          "qty": 500,
+          "unit": "g"
+        },
+        {
+          "item": "Charlotte potatoes",
+          "qty": 800,
+          "unit": "g"
+        },
+        {
+          "item": "red onions",
+          "qty": 6,
+          "unit": null
+        },
+        {
+          "item": "garlic",
+          "qty": 3,
+          "unit": "clove"
+        },
+        {
+          "item": "bouquet garni",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "butter",
+          "qty": 50,
+          "unit": "g"
+        },
+        {
+          "item": "olive oil",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "Romano pepper",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "sweet smoked paprika",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "stock",
+          "qty": 850,
+          "unit": "ml"
+        },
+        {
+          "item": "sour cream",
+          "qty": 150,
+          "unit": "g"
+        },
+        {
+          "item": "large bunch of parsley",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "fresh thyme",
+          "qty": 3,
+          "unit": "sprig"
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "seared-beetroot-salad-hummus-spiced-beef",
+      "title": "Seared Beetroot Salad with Creamy Hummus and Spiced Beef",
+      "image": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F655b82d7-c44c-4bdb-83f9-7bf4909c2f5f_954x1192.png",
+      "time": {
+        "label": "~1 h",
+        "minutes": 60
+      },
+      "servings": "2–3",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/seared-beetroot-salad",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "ensalada",
+        "vacuno",
+        "betarraga",
+        "carne-molida",
+        "garbanzos"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-17",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "beetroots",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "item": "cucumber",
+          "qty": 0.5,
+          "unit": null
+        },
+        {
+          "item": "cherry tomatoes",
+          "qty": 12,
+          "unit": null
+        },
+        {
+          "item": "spring onions",
+          "qty": 6,
+          "unit": null
+        },
+        {
+          "item": "pomegranate seeds",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "coriander",
+          "qty": 2,
+          "unit": "handful"
+        },
+        {
+          "item": "lemon",
+          "qty": 0.5,
+          "unit": null
+        },
+        {
+          "item": "pomegranate molasses",
+          "qty": 0.5,
+          "unit": "tbsp"
+        },
+        {
+          "item": "olive oil",
+          "qty": 3,
+          "unit": "tbsp"
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "jalapeños",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "white wine vinegar",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": 1,
+          "unit": "pinch"
+        },
+        {
+          "item": "sugar",
+          "qty": 1,
+          "unit": "pinch"
+        },
+        {
+          "item": "chickpeas",
+          "qty": 1,
+          "unit": "can"
+        },
+        {
+          "item": "tahini",
+          "qty": 4,
+          "unit": "tbsp"
+        },
+        {
+          "item": "lemon",
+          "qty": 0.33,
+          "unit": null
+        },
+        {
+          "item": "ice cubes",
+          "qty": 4,
+          "unit": null
+        },
+        {
+          "item": "cold water",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "ground beef",
+          "qty": 300,
+          "unit": "g"
+        },
+        {
+          "item": "garlic",
+          "qty": 1,
+          "unit": "clove"
+        },
+        {
+          "item": "Lebanese 7 spice",
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "Lebanese flatbreads",
+          "qty": null,
+          "unit": null
+        }
+      ]
+    },
+    {
+      "slug": "cannellini-bean-pasta",
+      "title": "Cannellini Bean Pasta",
+      "image": "https://substackcdn.com/image/fetch/$s_!LnbZ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda6f973d-9db5-48d6-9f8f-e301abe754f8_2979x3723.jpeg",
+      "time": {
+        "label": "~1 h",
+        "minutes": 60
+      },
+      "servings": "4",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/cannellini-bean-pasta",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "pasta",
+        "vegetariano",
+        "legumbres",
+        "porotos-blancos"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-17",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "dried pasta",
+          "qty": 200,
+          "unit": "g"
+        },
+        {
+          "item": "cooked cannellini beans",
+          "qty": 300,
+          "unit": "g"
+        },
+        {
+          "item": "smoked lardons",
+          "qty": 75,
+          "unit": "g",
+          "optional": true
+        },
+        {
+          "item": "large carrot",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "celery",
+          "qty": 2,
+          "unit": "stalk"
+        },
+        {
+          "item": "onion",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "garlic",
+          "qty": 4,
+          "unit": "clove"
+        },
+        {
+          "item": "red chilli",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "item": "lemon",
+          "qty": 0.5,
+          "unit": null
+        },
+        {
+          "item": "tinned whole plum tomatoes",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "item": "fresh rosemary",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "white wine",
+          "qty": 100,
+          "unit": "ml"
+        },
+        {
+          "item": "dried oregano",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "chilli flakes",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "fennel seeds",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "olive oil",
+          "qty": 4,
+          "unit": "tbsp"
+        },
+        {
+          "item": "parmesan",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "dried cannellini beans",
+          "qty": 250,
+          "unit": "g",
+          "optional": true
+        },
+        {
+          "item": "fennel seeds",
+          "qty": 1,
+          "unit": "tsp",
+          "optional": true
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": null,
+          "optional": true
+        },
+        {
+          "item": "bay leaves",
+          "qty": 2,
+          "unit": "leaf",
+          "optional": true
+        },
+        {
+          "item": "chilli flakes",
+          "qty": 0.5,
+          "unit": "tsp",
+          "optional": true
+        },
+        {
+          "item": "garlic",
+          "qty": 2,
+          "unit": "clove",
+          "optional": true
+        },
+        {
+          "item": "olive oil",
+          "qty": 2,
+          "unit": "tbsp",
+          "optional": true
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null,
+          "optional": true
+        }
+      ]
+    },
+    {
+      "slug": "rice-paper-three-ways",
+      "title": "Rice Paper Three Ways",
+      "image": "https://substackcdn.com/image/fetch/$s_!wFGn!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F004409bc-db84-4835-a87b-b5734ff6545d_1472x1968.png",
+      "time": {
+        "label": "~20 min each",
+        "minutes": 20
+      },
+      "servings": "Not stated",
+      "source": {
+        "name": "Jesse Jenkins",
+        "from": "kitchenstudio.substack.com",
+        "url": "https://kitchenstudio.substack.com/p/rice-paper-three-ways",
+        "type": "url"
+      },
+      "video": null,
+      "tags": [
+        "pescado",
+        "papel-de-arroz",
+        "camarones",
+        "atun"
+      ],
+      "language": "en",
+      "dateAdded": "2026-12-17",
+      "cookSoon": false,
+      "ingredients": [
+        {
+          "item": "rice paper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "prawns",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "soy sauce",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "Chinese black vinegar",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "sugar",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "chilli oil",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "green onion",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "sesame seeds",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "neutral oil",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "rice paper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "eggs",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "cheese",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "mayonnaise",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "sriracha",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "pizza toppings",
+          "qty": null,
+          "unit": null,
+          "optional": true
+        },
+        {
+          "item": "coriander",
+          "qty": null,
+          "unit": null,
+          "optional": true
+        },
+        {
+          "item": "Thai basil",
+          "qty": null,
+          "unit": null,
+          "optional": true
+        },
+        {
+          "item": "green onion",
+          "qty": null,
+          "unit": null,
+          "optional": true
+        },
+        {
+          "item": "rice paper",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "frying oil",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "fresh tuna",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "cucumber",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "ginger",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "red chilli",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "chives",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "sesame oil",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "lime",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "crispy seaweed sheets",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "mayonnaise",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "sriracha",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "salt",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "sugar",
+          "qty": null,
+          "unit": null
+        },
+        {
+          "item": "MSG",
           "qty": null,
           "unit": null
         }
