@@ -47,6 +47,7 @@
       "leche-de-coco",
       "lentejas-negras",
       "lentejas-puy",
+      "lentejas-verdes",
       "papa",
       "papel-de-arroz",
       "pescado-blanco",
@@ -2174,7 +2175,9 @@
       },
       "video": null,
       "tags": [
-        "pollo"
+        "pollo",
+        "zapallo-italiano",
+        "tomate"
       ],
       "language": "en",
       "dateAdded": "2026-12-14",
@@ -2382,7 +2385,8 @@
       "video": null,
       "tags": [
         "arroz",
-        "pollo"
+        "pollo",
+        "garbanzos"
       ],
       "language": "en",
       "dateAdded": "2026-12-14",
@@ -2539,7 +2543,8 @@
       "video": null,
       "tags": [
         "guiso",
-        "vacuno"
+        "vacuno",
+        "papa"
       ],
       "language": "en",
       "dateAdded": "2026-12-14",
@@ -2692,7 +2697,8 @@
       "tags": [
         "guiso",
         "pollo",
-        "legumbres"
+        "legumbres",
+        "lentejas-verdes"
       ],
       "language": "en",
       "dateAdded": "2026-12-14",
@@ -2729,7 +2735,7 @@
           "unit": "clove"
         },
         {
-          "item": "lentils",
+          "item": "green lentils",
           "qty": 200,
           "unit": "g"
         },
@@ -2803,7 +2809,8 @@
       "video": null,
       "tags": [
         "horno",
-        "pollo"
+        "pollo",
+        "repollo"
       ],
       "language": "en",
       "dateAdded": "2026-12-14",
@@ -2929,7 +2936,9 @@
       "video": null,
       "tags": [
         "horno",
-        "pollo"
+        "pollo",
+        "papa",
+        "tomate"
       ],
       "language": "en",
       "dateAdded": "2026-12-14",
@@ -3091,7 +3100,9 @@
       "video": null,
       "tags": [
         "pasta",
-        "pollo"
+        "pollo",
+        "esparragos",
+        "arvejas"
       ],
       "language": "en",
       "dateAdded": "2026-12-14",
@@ -3217,7 +3228,8 @@
       "video": null,
       "tags": [
         "sopa",
-        "pollo"
+        "pollo",
+        "zanahoria"
       ],
       "language": "en",
       "dateAdded": "2026-12-14",
@@ -3290,7 +3302,8 @@
       "video": null,
       "tags": [
         "ensalada",
-        "pollo"
+        "pollo",
+        "zanahoria"
       ],
       "language": "en",
       "dateAdded": "2026-12-14",
@@ -3407,7 +3420,9 @@
       "tags": [
         "guiso",
         "pollo",
-        "legumbres"
+        "legumbres",
+        "carne-molida",
+        "porotos-blancos"
       ],
       "language": "en",
       "dateAdded": "2026-12-14",
